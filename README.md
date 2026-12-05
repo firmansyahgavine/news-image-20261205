@@ -1,5 +1,9 @@
 # THE WORLD TODAY — 5 December 2026
 
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/firmansyahgavine/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/firmansyahgavine/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+
 A newspaper front page that sums up the world's news of Saturday
 5 December 2026 in one image. Pure Python 3, standard library only.
 
@@ -45,3 +49,7 @@ files (verified: same sha256, 25,743 bytes, 1024x1024, under the
 - `main.py` — the whole program
 - `BUILD_NOTES.md` — concept, the day's news, and sources
 - `LICENSE` — MIT
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
